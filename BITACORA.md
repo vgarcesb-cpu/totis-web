@@ -485,3 +485,11 @@ Siguiente en la lista: `supervisor-api`. Pendiente aparte: borrar la cartilla.
   vengo de totis.cl y quiero hacer una consulta."
 - La etiqueta "Cloudflare D1" de las 4 tarjetas se cambió por la función de cada
   app: Bitácora, Gestión, Mantención y Registro técnico.
+
+## 25-dic-2026 — Token de Turnstile cuando se corta la señal
+
+- Hallazgo de Codex en el PR #15: si el mensaje llegaba al Worker pero se perdía
+  la respuesta, el formulario guardaba el token ya usado y el reintento fallaba
+  hasta recargar la página.
+- Ahora se pide un token nuevo también cuando falla la conexión, en los dos
+  formularios.
