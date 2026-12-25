@@ -13,7 +13,7 @@ a sus apps industriales (generadores, HVAC, UPS, calderas).
 
 - **Frontend:** `index.html` single-file, HTML/CSS/JS vanilla, sin frameworks.
 - **Hosting:** GitHub Pages (repo `vgarcesb-cpu/totis-web`), dominio `totis.cl` vía Cloudflare.
-- **Fondo propio:** `fondo.png`. Diseño oscuro, acento dorado (`--gold #d4af37`) y rosa.
+- **Fondo propio:** `fondo.webp` (respaldo `fondo.png`). Diseño oscuro, acento dorado (`--gold #d4af37`) y rosa.
 - **Backend del ecosistema:** Cloudflare Pages + Workers + D1. APIs en `totis-api.totis.cl` y `mail-api.totis.cl`.
 - **Contador de visitas:** REAL, vía Cloudflare Worker + D1 (NO usar localStorage — ya existe uno mejor).
 - **Correo:** Worker propio (`mail-api.totis.cl`), Resend por detrás. EmailJS eliminado del ecosistema.
@@ -51,8 +51,8 @@ el diseño base):
 
 1. **Sección "Sobre mí"** — historia profesional breve y elegante.
 2. **Métricas de visitantes** — Google Analytics o panel propio (ya hay contador Worker+D1).
-3. **Optimizar `fondo.png` → WebP** — reduce peso ~60-80%, carga más rápida. Servir
-   con `<picture>` y fallback PNG. (Víctor prefiere convertir sus imágenes con calma.)
+3. **[HECHO 25-dic-2026] Optimizar `fondo.png` → WebP** — de 7,5 MB a 380 KB, misma
+   resolución. Se sirve con `image-set()` en CSS y respaldo PNG.
 4. **Testimonios / casos de éxito** — de clientes, con estilo dorado coherente.
 5. **Mejorar el modal de contacto** — pulir UX del formulario.
 6. **[HECHO 05-nov-2026] Vista previa en redes sociales** — regla WAF

@@ -128,7 +128,8 @@ El favicon se embebió como **base64 directamente en el `<head>`** del index.htm
 ```
 totis-web/
 ├── index.html          ← archivo principal (1078 líneas con todo incluido)
-├── fondo.png           ← imagen de fondo del sitio
+├── fondo.webp          ← imagen de fondo del sitio (380 KB)
+├── fondo.png           ← respaldo del fondo para navegadores antiguos
 └── (sin otros archivos críticos)
 ```
 

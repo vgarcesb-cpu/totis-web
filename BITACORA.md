@@ -448,3 +448,12 @@ Siguiente en la lista: `supervisor-api`. Pendiente aparte: borrar la cartilla.
 - Se comparó 0,55 con 0,72: con 0,55 el título "Servicios" quedaba en 1,1:1
   de contraste en PC. Se dejó 0,72, el valor original.
 - Pendiente: los títulos de sección siguen bajo 4,5:1; falta aclarar su color.
+
+## 25-dic-2026 — Peso del fondo y segundo envío de los formularios
+
+- `fondo.png` (7,5 MB) se convirtió a `fondo.webp` (380 KB, calidad 88, misma
+  resolución 2944×1656). El PNG queda en el repo como respaldo.
+- Los dos formularios guardaban el token de Turnstile y lo reutilizaban. Cada
+  token sirve una vez, así que el segundo mensaje sin recargar podía fallar.
+  Ahora se pide uno nuevo tras cada respuesta del Worker y se borra si vence.
+- No cambian el Worker de correo ni los datos que se envían.
