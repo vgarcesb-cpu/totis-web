@@ -17,6 +17,7 @@ técnico de cada app vive en su propio repo (`CONTEXT.md` cuando aplica).
 
 - [x] `index.html` single-file, código propio, sin frameworks
 - [x] Diseño oscuro con imagen de fondo propia (`fondo.webp`, 380 KB; `fondo.png` queda de respaldo para navegadores antiguos)
+- [x] Textos legibles: contraste mínimo 4,5:1 y nada bajo 10 px
 - [x] Formularios: el token de Turnstile se renueva después de cada envío
 - [x] Velo oscuro sobre el fondo (`.bg-layer`, `rgba(8,8,8,0.72)`); el color va siempre en la última capa de `background`
 - [x] Logo TOTI'S® con animación gold, pills "SYSTEMS DEVELOPER"

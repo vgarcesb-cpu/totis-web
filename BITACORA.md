@@ -457,3 +457,13 @@ Siguiente en la lista: `supervisor-api`. Pendiente aparte: borrar la cartilla.
   token sirve una vez, así que el segundo mensaje sin recargar podía fallar.
   Ahora se pide uno nuevo tras cada respuesta del Worker y se borra si vence.
 - No cambian el Worker de correo ni los datos que se envían.
+
+## 25-dic-2026 — Legibilidad de textos en www.totis.cl
+
+- Se aclararon los títulos de sección, el gris de las tarjetas y la etiqueta
+  "Cloudflare D1". Contraste medido: títulos de sección de 1,8:1 a 5,2:1 en el
+  peor caso; tarjetas de 3,9:1 a 7,1:1; etiqueta de 3,1:1 a 6,1:1.
+- Los textos de 9 a 12 px suben 1 o 2 px. El lema queda en su tamaño, más opaco.
+- Las etiquetas de las tarjetas de proyectos quedan alineadas abajo. En PC, la
+  de UPS se metía en la misma línea del texto.
+- No cambian logo, colores de marca, fondo ni orden de las secciones.
