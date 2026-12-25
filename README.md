@@ -19,6 +19,7 @@ técnico de cada app vive en su propio repo (`CONTEXT.md` cuando aplica).
 - [x] Diseño oscuro con imagen de fondo propia (`fondo.webp`, 380 KB; `fondo.png` queda de respaldo para navegadores antiguos)
 - [x] Textos legibles: contraste mínimo 4,5:1 y nada bajo 10 px
 - [x] Íconos SVG de línea dentro de `index.html` (Lucide, licencia ISC), sin emojis ni librerías
+- [x] WhatsApp abre con un mensaje ya escrito; las tarjetas muestran la función de cada app
 - [x] Formularios: el token de Turnstile se renueva después de cada envío
 - [x] Velo oscuro sobre el fondo (`.bg-layer`, `rgba(8,8,8,0.72)`); el color va siempre en la última capa de `background`
 - [x] Logo TOTI'S® con animación gold, pills "SYSTEMS DEVELOPER"

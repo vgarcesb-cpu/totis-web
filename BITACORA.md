@@ -477,4 +477,11 @@ Siguiente en la lista: `supervisor-api`. Pendiente aparte: borrar la cartilla.
   tapaba parte del nombre.
 - Prueba real del token de Turnstile en el Samsung S26: dos consultas seguidas
   sin recargar, ambos correos recibidos (02:24 y 02:25). El formulario de redes
-  sociales usa el mismo arreglo y se probó solo simulado.
+  sociales también se probó en el S26: correo recibido (02:32) y WhatsApp abierto.
+
+## 25-dic-2026 — Mensaje de WhatsApp y etiquetas de proyectos
+
+- El botón de WhatsApp abre el chat con un mensaje ya escrito: "Hola Víctor,
+  vengo de totis.cl y quiero hacer una consulta."
+- La etiqueta "Cloudflare D1" de las 4 tarjetas se cambió por la función de cada
+  app: Bitácora, Gestión, Mantención y Registro técnico.
