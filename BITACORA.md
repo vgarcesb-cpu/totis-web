@@ -493,3 +493,23 @@ Siguiente en la lista: `supervisor-api`. Pendiente aparte: borrar la cartilla.
   hasta recargar la página.
 - Ahora se pide un token nuevo también cuando falla la conexión, en los dos
   formularios.
+
+## 25-dic-2026 — Ecosistema: Codex, skills de diseño y Caldera
+
+- **Codex no revisaba los PR desde el 15-nov-2026.** Su conector ya no estaba
+  instalado en GitHub, por eso no contestaba ni mostraba error. Se volvió a
+  conectar desde ChatGPT (Complementos → GitHub → Reconectar y Configurar en
+  GitHub). Probado en `caldera-app` y `totis-web`: revisa cada PR al abrirlo.
+- **Si vuelve a quedar callado:** mirar en GitHub → Settings → Applications que
+  aparezca "ChatGPT Codex Connector". Después comentar `@codex review` en un PR;
+  si reacciona con 👀, está funcionando.
+- **Skill nueva `auditoria-diseno-totis`:** revisa el aspecto de una página o
+  app y entrega la lista de hallazgos sin cambiar nada. Adaptada de unslop, de
+  Damir Sokolovsky (https://github.com/heydamir/unslop, CC BY 4.0).
+- **Skill `diseno-portal-fach` actualizada:** contraste mínimo 4,5:1, botones de
+  40 px en el teléfono, avisos amarillos solo en el Dashboard, modo oscuro y
+  tamaño de letra.
+- **Caldera es la referencia** del modo oscuro y del botón A+. Aprobada por
+  Víctor en el Mac y en el S26. El detalle está en el README de `caldera-app`.
+- **Pendiente:** llevar lo mismo a Generadores, HVAC, UPS y las demás apps, una
+  por vez. Sigue Generadores.
