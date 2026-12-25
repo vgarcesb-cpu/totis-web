@@ -467,3 +467,14 @@ Siguiente en la lista: `supervisor-api`. Pendiente aparte: borrar la cartilla.
 - Las etiquetas de las tarjetas de proyectos quedan alineadas abajo. En PC, la
   de UPS se metía en la misma línea del texto.
 - No cambian logo, colores de marca, fondo ni orden de las secciones.
+
+## 25-dic-2026 — Íconos SVG y pie de página en www.totis.cl
+
+- Los emojis de las tarjetas y formularios se cambiaron por íconos de línea
+  dorados (Lucide, licencia ISC), dibujados dentro de `index.html`.
+- El campo "Red" del correo llega como "WhatsApp", sin emoji.
+- El pie deja espacio abajo en pantallas de hasta 720 px: el botón de consulta
+  tapaba parte del nombre.
+- Prueba real del token de Turnstile en el Samsung S26: dos consultas seguidas
+  sin recargar, ambos correos recibidos (02:24 y 02:25). El formulario de redes
+  sociales usa el mismo arreglo y se probó solo simulado.
