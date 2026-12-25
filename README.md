@@ -17,6 +17,7 @@ técnico de cada app vive en su propio repo (`CONTEXT.md` cuando aplica).
 
 - [x] `index.html` single-file, código propio, sin frameworks
 - [x] Diseño oscuro con imagen de fondo propia (`fondo.png`, en el repo)
+- [x] Velo oscuro sobre el fondo (`.bg-layer`, `rgba(8,8,8,0.72)`); el color va siempre en la última capa de `background`
 - [x] Logo TOTI'S® con animación gold, pills "SYSTEMS DEVELOPER"
 - [x] Tarjetas enlazadas a los dominios propios `*.totis.cl`
 - [x] Botones WhatsApp / Facebook / Instagram

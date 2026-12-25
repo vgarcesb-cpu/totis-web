@@ -438,3 +438,13 @@ Siguiente en la lista: `supervisor-api`. Pendiente aparte: borrar la cartilla.
 - WhatsApp mostraba título y descripción sin imagen: la PNG pesaba 645 KB
   (1800×945). Se agrega `og-totis.jpg` 1200×630 de ~60 KB y las etiquetas
   `og:image`/`twitter:image` apuntan a ella.
+
+## 25-dic-2026 — Velo oscuro del fondo en www.totis.cl
+
+- El velo sobre `fondo.png` (`.bg-layer`) nunca se aplicaba: el color estaba
+  primero en `background` y CSS solo lo acepta en la última capa, así que el
+  navegador descartaba la regla completa.
+- Se movió `rgba(8,8,8,0.72)` al final. No cambia ningún otro estilo.
+- Se comparó 0,55 con 0,72: con 0,55 el título "Servicios" quedaba en 1,1:1
+  de contraste en PC. Se dejó 0,72, el valor original.
+- Pendiente: los títulos de sección siguen bajo 4,5:1; falta aclarar su color.
